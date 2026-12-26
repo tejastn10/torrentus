@@ -25,6 +25,7 @@ const App: FC = () => {
 				<div className="action">
 					{/** biome-ignore lint/a11y/noStaticElementInteractions: <Template> */}
 					{/** biome-ignore lint/a11y/useValidAnchor: <Template> */}
+					{/** biome-ignore lint/a11y/useKeyWithClickEvents: <Template> */}
 					<a target="_blank" rel="noreferrer" onClick={ipcHandle}>
 						Send IPC
 					</a>

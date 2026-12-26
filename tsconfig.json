@@ -1,5 +1,6 @@
 {
 	"extends": "@electron-toolkit/tsconfig/tsconfig.web.json",
+	"files": ["src/preload/index.d.ts"],
 	"include": [
 		// Renderer specific
 		"src/renderer/src/**/*",
@@ -26,9 +27,8 @@
 		"allowSyntheticDefaultImports": true,
 		"strict": true,
 		"noEmit": true,
-		"baseUrl": "./",
 		"paths": {
-			"@renderer/*": ["src/renderer/src/*"]
+			"@renderer/*": ["./src/renderer/src/*"]
 		}
 	}
 }
